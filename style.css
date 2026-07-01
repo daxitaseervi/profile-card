@@ -1,0 +1,32 @@
+:root {
+  --blue: hsl(185, 75%, 39%);
+  --navy: hsl(229, 23%, 23%);
+  --gray-dark: hsl(227, 10%, 46%);
+  --gray-light: hsl(225, 10%, 92%);
+
+  /* name and stats */
+  --primary-size: 18px;
+  --paragraph-size: 15px;
+
+  --font-family: "Kumbh Sans", Arial, Helvetica, sans-serif;
+
+  --weight-regular: 400;
+  --weight-bold: 700;
+}
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: var(--font-family);
+}
